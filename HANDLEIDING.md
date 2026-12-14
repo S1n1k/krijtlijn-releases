@@ -6,7 +6,7 @@ KrijtLijn werkt in Claude. Je gebruikt je **eigen Claude-abonnement**: geen API-
 
 > ⚠️ **Nooit namen van leerlingen.** Typ nergens in KrijtLijn namen of andere gegevens van leerlingen: niet in het klasprofiel, niet in een opdracht, niet in een opgeladen document. Gebruik altijd **nummers** ("Leerling 1", "Leerling 2"). Wat je aan de AI vraagt, gaat naar Anthropic.
 >
-> Als extra vangnet: zet de namen van je leerlingen in de **namenlijst** (Instellingen › Gegevens en hulp › Privacy). Je kunt ze ook inlezen uit een Excel-, CSV-, PDF- of Word-bestand, of in de geïnstalleerde app uit een foto of scan. De lijst blijft op je pc. Elke naam uit die lijst wordt [leerling] in alles wat naar Claude gaat. Foto's en scans krijg je altijd eerst te zien: de geïnstalleerde app maakt de namen die ze herkent zwart, en je sleept zelf zwarte vakken over wat nog weg moet.
+> Als extra vangnet: KrijtLijn filtert de namen uit je **namenlijst** weg en toont je eerst wat er verstuurd wordt. Zet de namen van je leerlingen in de namenlijst (Instellingen › Gegevens en hulp › Privacy). Je kunt ze ook inlezen uit een Excel-, CSV-, PDF- of Word-bestand, of in de geïnstalleerde app uit een foto of scan. De lijst blijft op je pc. Elke naam uit die lijst wordt [leerling] in alles wat naar Claude gaat, en voor er iets vertrekt, zie je de tekst en klik jij op **Verstuur naar Claude**. Namen die niet in je lijst staan of bijnamen kan KrijtLijn niet kennen: let daarop in dat venster. Foto's en scans krijg je altijd eerst te zien: de geïnstalleerde app maakt de namen die ze herkent zwart, en je sleept zelf zwarte vakken over wat nog weg moet.
 
 Vraag eerst toestemming aan de maker voordat je KrijtLijn installeert (zie [Rechten](#rechten)).
 
@@ -33,7 +33,7 @@ Meer heb je niet nodig: je hoeft geen extra programma's te downloaden. Claude do
 6. Claude vraagt of KrijtLijn Claude mag gebruiken. Klik op **Toestaan**. Zonder die toestemming kan KrijtLijn geen lesfiches of toetsen opstellen.
 7. In de browser bovenaan staat: **"Je werkt in de browser: hier wordt niets bewaard."** Klik daar op **Installeer als app** en volg de stappen van Claude. KrijtLijn wordt dan een app op je pc, en vanaf dan open je hem zoals elke andere app.
 8. In de app bovenaan staat dat de app toegang tot je bestanden nodig heeft. Klik op **Geef toegang** en sta het toe. Je gegevens komen dan in de map **KrijtLijn** in je gebruikersmap. Ze blijven alleen op je eigen pc.
-9. Typ je naam in het welkomvenster. Daarna neemt KrijtLijn je mee door de volledige rondleiding (13 stappen): begin bij de Uploadzone en klik telkens op **Volgende**. Sluit je de app halverwege, dan begint de rondleiding de volgende keer opnieuw. Later start je ze opnieuw bij **Instellingen**.
+9. Typ je naam in het welkomvenster. Daarna neemt KrijtLijn je mee door de volledige rondleiding (14 stappen): begin bij de Uploadzone en klik telkens op **Volgende**. Sluit je de app halverwege, dan begint de rondleiding de volgende keer opnieuw. Later start je ze opnieuw bij **Instellingen**.
 10. **Weer (optioneel):** vul bij **Instellingen › Weergave › Plaats voor het weer** je gemeente in. Het weersymbool staat naast KrijtLijn, bovenaan links. Laat je de plaats leeg, dan toont het het weer in Brussel.
 11. **Open laten na sluiten (optioneel):** klik bij **Instellingen › Sluiten** op **Zet in het systeemvak** en sta het toe. KrijtLijn krijgt dan een icoon rechts onderaan bij de klok. Sluit je het venster, dan blijft KrijtLijn meestal open op de achtergrond; klik op het icoon om het terug te halen. Echt afsluiten: rechtsklik op het icoon en kies **Exit**.
 
@@ -49,7 +49,7 @@ De opdracht bevat nooit namen, alleen leerlingnummers en punten. Kijk het result
 ## Bijwerken
 Had je de app al als Doelzicht of Klaskompas? Dan werk je hem gewoon bij zoals hieronder: hij krijgt de nieuwe naam en neemt je gegevens bij het eerste openen over uit de oude map Doelzicht of Klaskompas.
 
-KrijtLijn kijkt bij elk openen of er een nieuwe versie is. Is die er, dan staat je assistent in vuur en vlam, met het label **Nieuwe versie!**, en zwaait hij naar je. Klik op **Kopieer opdracht**, open Claude Code in dezelfde map als bij stap 2 en plak de opdracht. Daarna vraagt KrijtLijn opnieuw toegang tot je bestanden: klik bovenaan op **Geef toegang**. Je naam en al je gegevens zijn er dan meteen weer. Typ niets opnieuw in voordat je toegang gaf.
+KrijtLijn kijkt bij elk openen of er een nieuwe versie is. Is die er, dan staat bovenaan het menu een knop **🔥 Versie … is uit** en staat je assistent in vuur en vlam (ook als je assistent uit staat, zie je de knop). Klik op **Kopieer opdracht**, open Claude Code in dezelfde map als bij stap 2 en plak de opdracht. Daarna vraagt KrijtLijn opnieuw toegang tot je bestanden: klik bovenaan op **Geef toegang**. Je naam en al je gegevens zijn er dan meteen weer. Typ niets opnieuw in voordat je toegang gaf.
 
 **Opmerkingen in Claude**: Claude laat je op elke artifact opmerkingen geven door ergens in de pagina te klikken. Dat is een functie van Claude, niet van KrijtLijn: je hebt ze niet nodig. Vraag je Claude om die opmerkingen uit te voeren, dan past hij alleen jouw eigen exemplaar aan. Bij de volgende update wordt dat overschreven. Fouten of wensen meld je dus beter aan de maker, dan krijgt iedereen ze.
 

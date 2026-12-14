@@ -1,5 +1,28 @@
 # Wat is er nieuw in KrijtLijn
 
+## 0.2.25 (14 december 2026)
+
+**Je ziet eerst wat naar Claude gaat**
+- Voor iets vertrekt, toont KrijtLijn je de tekst, met de namen al vervangen door [leerling]. Pas als jij op "Verstuur naar Claude" klikt, gaat hij weg. Woorden met een hoofdletter midden in een zin staan in het geel: daar kan een naam tussen zitten die KrijtLijn niet kent. Selecteer zo'n naam en klik "Maak er [leerling] van": hij gaat meteen in je namenlijst. Uitzetten kan bij Instellingen › Privacy (niet aangeraden).
+- Maakt een opdracht meerdere delen (zoals TOP-X), dan zie je elk deel apart; vanaf het tweede deel kun je kiezen voor "Verstuur dit en de volgende delen". De automatische kwaliteitscheck na een lesfiche of toets vraagt het niet opnieuw.
+- Namen die aan elkaar geschreven zijn (EmmaPeeters, Peeters_Emma in een bestandsnaam) en namen in de tekst van een toets worden nu ook weggefilterd. Ook je feedback via GitHub en de opdracht voor Skore gaan door de namenfilter.
+- De namenfilter vangt nu ook verkleinwoorden en roepvormen (Emmaatje, Lucaske, Jantje) en maakt van elk e-mailadres [e-mailadres].
+- Je namenlijst inlezen gaat beter: klaslijsten in een Word-tabel, Excel zonder kopregel, lijsten met klascodes, nummers, e-mailadressen of opmerkingen tussen haakjes en namen als d'Ursel worden nu goed herkend.
+- Eerlijker uitleg bij Privacy: KrijtLijn kan alleen namen wegfilteren die het kent. Een bijnaam of een leerling die niet in je lijst staat, zie jij in het controlevenster.
+
+**Je assistent als startgids**
+- In het begin zegt je assistent stap voor stap wat je eerst moet doen: namenlijst, uurrooster, leerplan, je eerste lesfiche en (voor een jaarplanning) de schoolkalender. Telkens één stap, met een knop die je er meteen naartoe brengt.
+- Typ bij je assistent (Ctrl+J) een scherm om het te openen, of "wat nu?" voor je volgende stap. Hij werkt nu helemaal zonder AI: er gaat niets meer naar Claude. Formulieren laten invullen via de assistent kan niet meer; dat doe je in het formulier zelf.
+
+**Wat is er nieuw**
+- Na een update toont KrijtLijn één keer wat er veranderd is, zoals dit venster. Sloeg je versies over, dan zie je alles wat je gemist hebt. De hele geschiedenis staat bij Instellingen › Versie › "Bekijk alle wijzigingen".
+- Een nieuwe versie zie je nu altijd bovenaan het menu, ook als je assistent uit staat. Eén klik kopieert de opdracht om bij te werken.
+- Mooiere vlammen rond je assistent als er een nieuwe versie is.
+
+**Rondleiding**
+- De eerste stap zegt nu wat je minstens nodig hebt voor je iets laat maken: je uurrooster (en de schoolkalender voor een jaarplanning). De rest mag later. Bij Leerplannen staat nu duidelijk dat je daar je leerplan inleest.
+- Nieuwe stap: eerst je namenlijst invullen.
+
 ## 0.2.24 (11 december 2026)
 
 **Geen enkele leerlingnaam naar Claude**

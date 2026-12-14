@@ -4,7 +4,7 @@ Dit stappenplan neemt je stap voor stap mee: van installeren tot je eerste lesfi
 KrijtLijn is gemaakt door **Thomas L.**, leerkracht.
 KrijtLijn is gratis. Helpt het je? [♥ Trakteer op een koffie](https://ko-fi.com/krijtlijn) (nooit verplicht).
 
-> ⚠️ **Nooit namen van leerlingen.** Typ nergens in KrijtLijn namen of andere gegevens van leerlingen. Gebruik altijd nummers ("Leerling 1"). Wat je aan Claude vraagt, gaat naar Anthropic.
+> ⚠️ **Nooit namen van leerlingen.** Typ nergens in KrijtLijn namen of andere gegevens van leerlingen. Gebruik altijd nummers ("Leerling 1"). Wat je aan Claude vraagt, gaat naar Anthropic. Als extra vangnet filtert KrijtLijn de namen uit je **namenlijst** weg en toont je eerst wat er verstuurd wordt (Instellingen › Gegevens en hulp › Privacy).
 
 **Inhoud**
 1. [Wat heb je nodig?](#1-wat-heb-je-nodig)
@@ -78,7 +78,7 @@ Het welkomvenster vraagt hoe KrijtLijn je mag noemen. Typ je naam en klik op **A
 ![Welkomvenster](screenshots/stappen/03-welkom.png)
 
 **Stap 9. Doorloop de rondleiding.**
-Meteen daarna start de rondleiding: 13 korte stappen langs alle schermen. Klik telkens op **Volgende** tot **Aan de slag!**. De eerste keer kun je ze niet overslaan: zo weet je zeker waar alles staat. Sluit je de app halverwege, dan begint de rondleiding de volgende keer opnieuw. Later start je ze opnieuw bij **Instellingen › Start de rondleiding opnieuw**.
+Meteen daarna start de rondleiding: 14 korte stappen langs alle schermen. Klik telkens op **Volgende** tot **Aan de slag!**. De eerste keer kun je ze niet overslaan: zo weet je zeker waar alles staat. Sluit je de app halverwege, dan begint de rondleiding de volgende keer opnieuw. Later start je ze opnieuw bij **Instellingen › Start de rondleiding opnieuw**.
 
 ![Rondleiding, stap 1: de Uploadzone](screenshots/stappen/04-rondleiding.png)
 
@@ -178,9 +178,9 @@ De **Schoolagenda** toont je week volgens je uurrooster: per lesuur je les uit d
 
 ## 7. Bijwerken naar een nieuwe versie
 
-KrijtLijn kijkt bij elk openen of er een nieuwe versie is. Is die er, dan staat je assistent rechtsonder **in vuur en vlam** met het label **Nieuwe versie!**
+KrijtLijn kijkt bij het openen en daarna elk halfuur of er een nieuwe versie is. Is die er, dan staat bovenaan het menu een knop **🔥 Versie … is uit** en staat je assistent rechtsonder **in vuur en vlam**.
 
-1. Klik op **Kopieer opdracht**.
+1. Klik op de knop (of bij je assistent op **Kopieer opdracht**): de opdracht staat nu op je klembord.
 2. Open Claude Code in **dezelfde map als bij stap 1** (de map waarin `krijtlijn-code` staat) en plak de opdracht.
 3. Klik op **Toestaan** als Claude het vraagt.
 4. Open daarna de app en klik op **Geef toegang**. Je naam en al je gegevens zijn er meteen weer.
