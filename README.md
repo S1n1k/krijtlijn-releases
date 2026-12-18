@@ -10,7 +10,7 @@ KrijtLijn is een werkruimte voor Vlaamse leerkrachten. Je bereidt er je lessen m
 
 📘 **[Handleiding: KrijtLijn installeren](HANDLEIDING.md)** (kort, met problemen en privacy)
 
-Nieuwste versie: **0.2.25** (14 december 2026). [Wat is er nieuw?](CHANGELOG.md)
+Nieuwste versie: **0.2.26** (18 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 
 > [!IMPORTANT]
 > ### ☕ KrijtLijn is gratis. Help je mee om het zo te houden?
@@ -19,7 +19,7 @@ Nieuwste versie: **0.2.25** (14 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 >
 > **[♥ Trakteer op een koffie via Ko-fi](https://ko-fi.com/krijtlijn)** · zonder account, met bankkaart of PayPal · nooit verplicht
 
-> ⚠️ **Nooit namen van leerlingen.** Gebruik in KrijtLijn altijd nummers ("Leerling 1"), nooit namen of andere gegevens van leerlingen.
+> ⚠️ **Nooit namen van leerlingen naar Claude.** Gebruik in je opdrachten altijd nummers ("Leerling 1"), nooit namen of andere gegevens van leerlingen.
 
 ![Lesfiche in KrijtLijn](screenshots/lesfiche.png)
 
@@ -27,6 +27,7 @@ Nieuwste versie: **0.2.25** (14 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 
 - **Lesfiches** met differentiatie, afgestemd op je klas
 - **Toetsen en evaluatie** in overzichtelijke tabbladen: toetsen en examens met verbetersleutel, de rubric er meteen bij, feedback per leerling en resultaten uit Skore
+- **Klassenraad**: commentaar per leerling op basis van de rapporten die je oplaadt, voor de periode die jij aanduidt. De rapporten blijven op je pc: KrijtLijn haalt er de namen uit en jij ziet eerst welke tekst naar Claude vertrekt
 - **TOP-X project**: met één knop de volledige TOP-X checklist afwerken rond een thema, met alle documenten voor de leraar, een PowerPoint voor de klas en alles in één zip
 - **Wat heb ik al**: je eigen bestaande lesvoorbereidingen, toetsen, opdrachten en studietaken inlezen en verder gebruiken
 - **Kwaliteitscheck** van toetsen en lesfiches naast het referentiekader voor onderwijskwaliteit (OK) van de inspectie, meteen na het maken: een groen vinkje als er geen werkpunten zijn
@@ -36,10 +37,10 @@ Nieuwste versie: **0.2.25** (14 december 2026). [Wat is er nieuw?](CHANGELOG.md)
 - **Resultaten uit Skore** (Excel-export): feedback, feedforward en rapportcommentaar per leerling. De namen blijven op je pc; Claude ziet alleen nummers. Met Claude in Chrome vul je de feedback daarna automatisch in Skore in
 - **Jaarplanning** op basis van je uurrooster en de schoolkalender; verandert je rooster tijdens het schooljaar, dan voeg je een nieuwe versie toe vanaf een datum. Claude maakt ook een **leerlijn per graad** uit je leerplan
 - **Schoolagenda**, studietaken en hybride lessen
-- **Uploadzone** voor alle documenten van je school (PDF, Word of Excel): uurrooster, schoolkalender, examenrooster, leerplannen, evaluatiebeleid, toetssjabloon… Een checklist kleurt groen wat er al is en rood wat nog ontbreekt (je kiest zelf wat jij nodig hebt); roosters en kalenders worden meteen ingelezen
+- **Uploadzone** met een eigen vak per puntje: namenlijst, uurrooster, schoolkalender, examenrooster, leerplan, evaluatiebeleid, toetssjabloon… Wat in orde is, kleurt groen. Roosters, kalenders en leerplandoelen worden meteen ingelezen, en per puntje kies je bij welke taken Claude het gebruikt
 - **Keuze van het Claude-model** en een overzicht van je aanvragen
 - **Export** naar Word, PDF, Excel, CSV en PowerPoint, en alles van een scherm in één zip
-- Een **persoonlijke assistent** die je doelen bewaakt, je week helpt voorbereiden, vragen over je eigen planning beantwoordt en na jouw ja zelf een lesfiche of toets maakt
+- Een **persoonlijke assistent** die je in het begin stap voor stap op weg zet, je doelen bewaakt, tips geeft en schermen voor je opent. Hij werkt zonder AI: er gaat niets naar Claude
 
 ## Zo ziet het eruit
 
@@ -65,7 +66,7 @@ Hoe je KrijtLijn in je Claude-account zet en bijwerkt, staat in de **[handleidin
 
 - Je gegevens staan alleen op je eigen pc.
 - Wat je naar de AI stuurt (onderwerp, doelen, sjablonen, documenten) gaat naar Anthropic om de tekst op te stellen.
-- **Zet nooit namen of gegevens van leerlingen in KrijtLijn.** Gebruik nummers.
+- **Zet geen namen of gegevens van leerlingen in je opdrachten.** Gebruik nummers. Uitzonderingen die op je pc blijven: je namenlijst, de Skore-export en de rapporten voor de klassenraad.
 - Extra vangnet: KrijtLijn filtert de namen uit je **namenlijst** weg en toont je eerst wat er verstuurd wordt (Instellingen › Gegevens en hulp › Privacy). Elke naam uit die lijst wordt [leerling], en voor iets naar Claude gaat, zie je de tekst en klik jij op **Verstuur naar Claude**. Foto's en scans kijk je ook eerst na. Een naam die niet in je lijst staat of een bijnaam kan KrijtLijn niet kennen: die zie je in het controlevenster. De lijst blijft op je pc.
 - **KrijtLijn verwijderen** (Instellingen › Gegevens en hulp) wist al je gegevens en geeft je een opdracht voor Claude Code die de rest opruimt.
 - Voor het weersymbool gaat alleen een plaatsnaam naar Open-Meteo.

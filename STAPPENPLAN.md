@@ -4,7 +4,7 @@ Dit stappenplan neemt je stap voor stap mee: van installeren tot je eerste lesfi
 KrijtLijn is gemaakt door **Thomas L.**, leerkracht.
 KrijtLijn is gratis. Helpt het je? [♥ Trakteer op een koffie](https://ko-fi.com/krijtlijn) (nooit verplicht).
 
-> ⚠️ **Nooit namen van leerlingen.** Typ nergens in KrijtLijn namen of andere gegevens van leerlingen. Gebruik altijd nummers ("Leerling 1"). Wat je aan Claude vraagt, gaat naar Anthropic. Als extra vangnet filtert KrijtLijn de namen uit je **namenlijst** weg en toont je eerst wat er verstuurd wordt (Instellingen › Gegevens en hulp › Privacy).
+> ⚠️ **Nooit namen van leerlingen naar Claude.** Typ geen namen of andere gegevens van leerlingen in je opdrachten of documenten. Gebruik altijd nummers ("Leerling 1"). Wat je aan Claude vraagt, gaat naar Anthropic. Als extra vangnet filtert KrijtLijn de namen uit je **namenlijst** (bovenaan in de Uploadzone) weg en toont je eerst wat er verstuurd wordt. De namenlijst zelf blijft op je pc.
 
 **Inhoud**
 1. [Wat heb je nodig?](#1-wat-heb-je-nodig)
@@ -78,7 +78,7 @@ Het welkomvenster vraagt hoe KrijtLijn je mag noemen. Typ je naam en klik op **A
 ![Welkomvenster](screenshots/stappen/03-welkom.png)
 
 **Stap 9. Doorloop de rondleiding.**
-Meteen daarna start de rondleiding: 14 korte stappen langs alle schermen. Klik telkens op **Volgende** tot **Aan de slag!**. De eerste keer kun je ze niet overslaan: zo weet je zeker waar alles staat. Sluit je de app halverwege, dan begint de rondleiding de volgende keer opnieuw. Later start je ze opnieuw bij **Instellingen › Start de rondleiding opnieuw**.
+Meteen daarna start de rondleiding: 15 korte stappen langs alle schermen. Klik telkens op **Volgende** tot **Aan de slag!**. De eerste keer kun je ze niet overslaan: zo weet je zeker waar alles staat. Sluit je de app halverwege, dan begint de rondleiding de volgende keer opnieuw. Later start je ze opnieuw bij **Instellingen › Start de rondleiding opnieuw**.
 
 ![Rondleiding, stap 1: de Uploadzone](screenshots/stappen/04-rondleiding.png)
 
@@ -88,23 +88,25 @@ Meteen daarna start de rondleiding: 14 korte stappen langs alle schermen. Klik t
 
 De **Uploadzone** (menu links, onderaan bij *School*) is de plek waar KrijtLijn al zijn informatie haalt. Alles wat Claude maakt, houdt zich aan wat hier staat.
 
-**Stap 10. Sleep je documenten in het vak.**
-Sleep je bestanden naar **Sleep je documenten hierheen**, of klik erop om ze te kiezen. PDF, Word, Excel, tekst en foto's werken allemaal. Begin met:
+Elk puntje heeft een eigen kaart met een eigen uploadvak. Een kaart krijgt een **groene rand** zodra het puntje in orde is.
+
+**Stap 10. Begin met je namenlijst.**
+Rond de kaart **Namenlijst leerlingen** brandt een vuurrand zolang ze ontbreekt: dat is het belangrijkste puntje. Sleep er je klaslijst in (Excel, CSV, PDF, Word, of in de app ook een foto of scan), of typ de namen zelf. Kijk ze even na. De namen blijven op je pc; KrijtLijn haalt ze weg uit alles wat naar Claude gaat.
+
+![Uploadzone met een kaart per puntje](screenshots/stappen/05-uploadzone.png)
+
+**Stap 11. Sleep je andere documenten in hun vak.**
+Sleep elk bestand in het vak van zijn puntje, of klik erop om het te kiezen. PDF, Word, Excel, tekst en foto's werken allemaal. Begin met:
 - je **uurrooster**, de **schoolkalender** en eventueel het **examenrooster**: die worden meteen ingelezen voor je agenda en jaarplanning;
-- je **leerplan** of doelenkader;
+- je **leerplan**: de doelen worden meteen ingelezen. Je kunt ze ook plakken, per vak en graad;
 - de documenten van je school: evaluatiebeleid, schoolafspraken, ROK-kader, didactische fiches, toetssjabloon…
 
-Tip: je kunt een bestand vanuit elk scherm op **Uploadzone** in het menu slepen.
+Met **↻** vervang je een bestand door een nieuwe versie, met **🗑** wis je het. Heb jij iets niet nodig (bijvoorbeeld de TOP-X checklist)? Vink **nodig** uit: de kaart telt dan niet meer mee.
 
-**Stap 11. Kijk de checklist na.**
-Links staat de checklist: **groen ✓** = toegevoegd, **rood ✗** = ontbreekt nog. Heb jij iets niet nodig (bijvoorbeeld de TOP-X checklist)? Vink het rechts uit: het wordt grijs en telt niet meer mee.
+**Stap 12. Kies waarvoor Claude het gebruikt.**
+Bij elk puntje vink je aan bij welke taken Claude het gebruikt (lesfiches, toetsen, examens, opdrachten, TOP-X, jaarplanning). Je kunt er ook een eigen voorwaarde bij schrijven.
 
-![Uploadzone met checklist](screenshots/stappen/05-uploadzone.png)
-
-**Stap 12. Kijk bij elk document de soort na.**
-Onder het vak staat de lijst van je documenten. KrijtLijn raadt de **soort** uit de bestandsnaam. Klopt die niet, kies dan de juiste: elke soort is een puntje van de checklist. Bij **Geldt voor** vink je aan waarvoor Claude het document gebruikt (lesfiches, toetsen, examens, opdrachten, TOP-X, jaarplanning).
-
-![Documenten: soort en Geldt voor](screenshots/stappen/06-documenten.png)
+![Per puntje: bij welke taken en je eigen voorwaarde](screenshots/stappen/06-documenten.png)
 
 ---
 
@@ -116,9 +118,9 @@ Open **Rooster en kalender**. Kijk het ingelezen uurrooster en de kalender na en
 ![Rooster en kalender](screenshots/stappen/07-rooster.png)
 
 **Stap 14. Leerplan koppelen.**
-Open **Leerplannen**. Kijk de doelen na (codes en formulering moeten overeenkomen met het officiële leerplan) en vink aan voor welke **klassen** het leerplan geldt.
+Klik in de Uploadzone, op de kaart **Leerplan**, op **Doelen en klassen**. Kijk de doelen na (codes en formulering moeten overeenkomen met het officiële leerplan) en vink aan voor welke **klassen** het leerplan geldt.
 
-![Leerplannen](screenshots/stappen/08-leerplannen.png)
+![Doelen en klassen](screenshots/stappen/08-leerplannen.png)
 
 **Stap 15. Over jou.**
 Open **Instellingen › Jij en je klassen**. Vul je naam in, en je **afkorting** zoals op de roosters van je school: dan haalt Claude alleen jouw lessen uit een schoolrooster. Vink de vakken aan die je geeft.
@@ -165,11 +167,16 @@ Open **Jaarplanning**. Kies klas en vak, het leerplan en eventueel wensen, en kl
 ![Jaarplanning](screenshots/stappen/15-jaarplanning.png)
 
 **Stap 22. Leerlijn per graad (optioneel).**
-Onderaan links bij **Leerlijn per graad** kies je een leerplan en een graad en klik je op **Maak leerlijn**. Claude toont welke doelen in welk jaar aan bod komen en hoe ze opbouwen. De leerlijn komt ook in je Uploadzone (bij Leerlijnen).
+Onderaan links bij **Leerlijn per graad** kies je een leerplan en een graad en klik je op **Maak leerlijn**. Claude toont welke doelen in welk jaar aan bod komen en hoe ze opbouwen. De leerlijn komt ook in je Uploadzone (bij Leerlijn).
 
 ![Leerlijn per graad](screenshots/stappen/16-leerlijn.png)
 
-**Stap 23. Schoolagenda.**
+**Stap 23. Klassenraad.**
+Open **Klassenraad** en laad de rapporten van je leerlingen op: één bestand per leerling of de hele klas samen. Duid de periode aan (bijvoorbeeld DW1) en klik op de knop om het commentaar te maken. KrijtLijn leest de rapporten op je eigen pc en haalt de namen eruit; je ziet eerst welke tekst naar Claude vertrekt. Kijk elk commentaar na. Rapporten en commentaren worden niet bewaard: kopieer ze of exporteer ze naar Word, PDF of Excel.
+
+![Klassenraad](screenshots/stappen/19-klassenraad.png)
+
+**Stap 24. Schoolagenda.**
 De **Schoolagenda** toont je week volgens je uurrooster: per lesuur je les uit de jaarplanning, je lesfiches, toetsen en notities. Klik op een lesuur om een notitie toe te voegen.
 
 ![Schoolagenda](screenshots/stappen/17-agenda.png)

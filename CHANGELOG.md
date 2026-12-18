@@ -1,5 +1,84 @@
 # Wat is er nieuw in KrijtLijn
 
+## 0.2.26 (18 december 2026)
+
+**Nieuw scherm: Klassenraad**
+- Laad bij Maken › Klassenraad de rapporten van je leerlingen op (PDF, Word, tekst, of foto's en scans in de geïnstalleerde app): één bestand per leerling of de hele klas samen. KrijtLijn verdeelt ze zelf per leerling.
+- Duid de periode aan (bv. DW1 of Kerstrapport). KrijtLijn toont de periodes die het op de rapporten vindt, of je typt er zelf een. Claude krijgt de opdracht alleen op die periode te steunen.
+- De klas leest KrijtLijn vanzelf van de rapporten.
+- Je krijgt per leerling een commentaar van de klassenraad, dat je kunt aanpassen, kopiëren en exporteren naar Word, PDF of Excel. Attesten en beslissingen blijven bij de klassenraad.
+- Het rapport zelf gaat nooit naar Claude. KrijtLijn leest het op je pc en haalt de namen van je leerlingen eruit, net als adres, geboortedatum en telefoon als dat erbij vermeld staat. Een rapport zonder ingevulde naam vertrekt niet, en je ziet altijd eerst de tekst: één keer, voor alle leerlingen samen. Rapporten en commentaren worden niet bewaard.
+
+**Uploadzone: elk puntje zijn eigen vak**
+- De checklist is nu één overzicht van kaarten. Elk puntje heeft een eigen uploadvak en krijgt een groene gloed zodra het in orde is.
+- Nieuw in de checklist: Namenlijst leerlingen en Leerlijn (vakgebonden).
+- Je leerplan zet je nog maar op één plek: in de Uploadzone. KrijtLijn leest de doelen meteen in. "Leerplannen" staat niet meer apart in het menu; via "Doelen en klassen" kijk je de doelen na.
+- Rond de namenlijst brandt een vuurrand zolang ze ontbreekt: dat is het belangrijkste puntje. Zit ze erin, dan dooft het vuur en staat er "In orde".
+- Per puntje vink je aan of uit bij welke taken Claude het gebruikt, en kun je een eigen voorwaarde schrijven.
+- Leerplandoelen kun je ook gewoon plakken, per vak en graad, samen met de didactische fiches die erbij horen (geplakt, of als Word, PDF of Excel).
+- Van een Excel-bestand leest KrijtLijn nu alle tabbladen, niet alleen het eerste.
+- "Alles wissen" wist nu echt alles van de Uploadzone, ook de namenlijst, het rooster, de kalender, de leerplannen en de sjablonen. Er wordt eerst een back-up gemaakt. De wisknoppen zijn rood.
+- Met ↻ vervang je een bestand door een nieuwe versie, met 🗑 wis je het. Wat je later toevoegt, telt meteen mee.
+- Bij elk formulier staat nu waarmee Claude rekening houdt en wat nog ontbreekt.
+- Kies je bij een lesfiche geen doelen, dan kiest Claude ze zelf uit het leerplan van die klas.
+
+**Controlevenster**
+- Ook twee woorden met een hoofdletter na elkaar (bv. een voornaam en familienaam in een tabel), een woord alleen op een regel en een naam achter "Naam:" staan nu in het geel.
+
+**Namen: kijk je namenlijst even na**
+- Las je in een vorige versie een Excel in met vier of meer klassen naast elkaar, dan kan je namenlijst onvolledig zijn: de langste rijen vielen weg. Kijk ze na bij Instellingen › Privacy, of lees het bestand opnieuw in.
+- De namenlijst inlezen werkt nu ook met één kolom per klas, met één kop boven voornaam en familienaam, en met een titel boven de tabel. Staat er bij de meeste leerlingen maar één woord, dan zegt KrijtLijn dat.
+- Een klaslijst in Word of html wordt ook gelezen als de namen met Shift+Enter of als losse regels onder elkaar staan.
+- Een klaslijst in Word met samengevoegde cellen (bv. de klas één keer over alle rijen) wordt nu juist ingelezen.
+- Een adresblok met Shift+Enter in een Word-rapport wordt nu weggehaald, en een naam met een klas of nummer in de cel ("Peeters Emma (3A)", "1. Peeters Emma") wordt gelezen.
+- Een zorgfiche of maatregelenlijst ("Emma Peeters: extra tijd", ook als tabel met een vak erbij) vult de namenlijst nu ook, in Word, pdf en Excel. Ook meerdere namen op één regel ("Jonas Wouters, Tuur Maes en Fien Goossens", "Groep 1: Emma Peeters, Lars Janssens") worden gelezen.
+- Heet een leerling Lo of Frans, dan blijft het vak (LO, "Vak: Frans") in je aanvragen gewoon staan.
+- Rapporten op de kaart Namenlijst: alleen de leerling van elk blad komt in de lijst, geen vakken meer.
+- Een Excel-namenlijst met één tabblad per klas: ook op het tweede tabblad en verder worden alle leerlingen gelezen.
+- Na "Back-up herstellen" verdwijnen de oude meldingen op de kaarten.
+- Een Word-webpagina (.htm) kan nu ook bij "Wat heb ik al" gekozen worden.
+- Een uurrooster in twee bestanden (bv. voormiddag en namiddag), samen of na elkaar binnengesleept (ook na een herstart dezelfde dag), komt in hetzelfde rooster in plaats van in twee versies. Vervang je één van die bestanden met ↻, dan blijven de lesuren van het andere staan. Vul je zelf een latere "Geldt vanaf" in, dan wordt het een eigen versie. Vervangt een nieuw roosterbestand de lesuren uit een ander bestand, dan zegt de melding dat.
+- Heb je een standaardsjabloon voor Examens (of Toetsen, Opdrachten) naast een standaardsjabloon voor alles, dan krijgt een examen nu het examensjabloon. Een sjabloon dat je standaard maakt, geldt meteen, zonder herstart; een sjabloon dat je zelf kiest bij een toets, blijft gekozen.
+- Een schoolnaam ("…college", "Middenschool …") bovenaan rapporten of in een kolom ("Vorige school", "Campus") komt niet meer in de namenlijst, en "Rapport van …" staat niet meer bij "Niet als naam gelezen".
+- Een Word-webpagina (.htm) gaat als gewone tekst naar Claude, zonder opmaakcode en documenteigenschappen (zoals de auteur).
+- Een lege, hoge tabelcel (antwoordvak) is in de Word-export ook hoog.
+- "Resultaten uit Skore" als Word of PDF: alle punten staan in één kolom, zodat ook bij veel evaluaties niets meer van het blad valt. Excel houdt een kolom per evaluatie.
+- Typ je in een feedback terwijl nieuwe feedback binnenkomt, dan blijft jouw tekst ook bewaard.
+- Pas je het niveau of de notitie van een leerling aan, dan maakt "Maak feedback" voor die leerling nieuwe feedback (ook als er intussen leerlingen bijkwamen). Paste je die feedback daarna zelf aan, dan blijft jouw tekst staan.
+- Namen als Lotte van't Hof, Yassin el-Idrissi en Jan vanden Broeck worden nu ook herkend. Regels die op een naam lijken maar niet zo gelezen werden, somt KrijtLijn voor je op.
+- De filter herkent meer schrijfwijzen: De Smet en Desmet, Müller en Mueller, en namen als Le, Das en Do. Gewone woorden blijven staan.
+
+**Een grote bugronde: de belangrijkste verbeteringen**
+- Een uurrooster, examenrooster of kalender uit PDF, Word of Excel houdt nu elke les onder de juiste dag, ook met lege vakjes, blokuren of een gedraaide bladzijde.
+- Een toetssjabloon uit Word behoudt nu ook zijn koptekst, logo en voettekst. Laadde je er al een op, kijk het dan na bij Sjablonen.
+- Een leerplan uit Excel met een kolom "Leerplandoel" en een langere kolom uitleg: KrijtLijn leest nu zeker het doel.
+- Word-bestanden: schrijflijnen, tekenkaders, A/B/C-antwoorden en de grotere letters van de versie met ondersteuning blijven staan. Het papier is A4.
+- Typ je iets in je toets terwijl de rubric nog gemaakt wordt, dan zie je die tekst eerst in het controlevenster.
+- Pas je een lesfiche of toets zelf aan in het blad, dan houden het lesmateriaal, de toets en de rubric die je daarna maakt daar rekening mee. Vraag je een andere lesduur, dan krijg je die ook.
+- Plak je een deel van een leerplan bij "Doelen en klassen", dan komen die doelen erbij; je bestaande doelen blijven staan. Wis je een leerplan, rooster of kalender, dan gaat ook het document weg dat erbij hoorde.
+- Skore: een datum in de kop ("Toets 14/10/2026") wordt niet meer als maximum gelezen.
+- Een PDF vanuit de browser is nu ook leesbaar als je tekstgrootte niet op Normaal staat. Een brede figuur past nu op het blad, en figuren en regels worden niet meer doorgesneden bij een nieuwe bladzijde.
+- Een puntenoverzicht van de hele klas (één rij per leerling) kan ook bij Klassenraad: elke leerling houdt de vakken erboven.
+- Weet KrijtLijn niet zeker of een bestand leerlingnamen of rapporten bevat, dan bewaart het niets en vraagt het dat eerst aan jou.
+- Afdrukken en PDF maken in de geïnstalleerde app gebruikt weer de volle breedte van het blad.
+- Lijkt een bestand punten of rapporten van leerlingen te bevatten, dan vraagt KrijtLijn het eerst (voeg het nog eens toe als er geen leerlingen in staan). Een klaslijst (Excel, Word, PDF of tekst) die je in een ander vak zet, gaat naar de namenlijst.
+- Wis je het sjabloon dat de standaard was, dan wordt het volgende de standaard.
+- Resultaten uit Skore: een datum in een kolomtitel ("Toets 14/10") wordt niet meer als maximum gelezen, en een maximumrij "Maxpunten" of "Maximaal te behalen" wel.
+- Datums en uren uit Excel worden leesbaar ingelezen. Bij een PDF met enkele ingescande bladzijden leest de geïnstalleerde app die bladzijden nu ook.
+- Bij een lesfiche of toets blijven je zelfgetypte doelen staan als je doelen kiest, en volgt de doelenlijst de klas die je invult.
+- Wat je invulde of inlas, blijft staan als je even naar een ander scherm gaat.
+- Een datum die je in de kalender typt, wordt pas nagekeken als je klaar bent met typen.
+- Verwijder je de laatste les van een roosterversie, dan geldt de vorige versie weer.
+- Een rubric, vaktaallijst of toets die je open hebt, wordt niet meer overschreven door iets anders dat klaar is.
+- Een back-up slaat geen document meer stil over: lukt het niet, dan zegt KrijtLijn dat.
+- "Maak feedback" opnieuw klikken laat staan wat je zelf aanpaste: KrijtLijn maakt alleen feedback voor wie er nog geen heeft.
+- Twee opdrachten kort na elkaar: het tweede controlevenster sluit niet meer vanzelf.
+- Een naam in je wensen bij Skore wordt ook weggefilterd als je tijdens het wachten een ander bestand kiest.
+- Een les die je toevoegt terwijl Claude je jaarplanning maakt, blijft staan.
+- Vervang je met ↻ een examenrooster of schoolkalender, dan verdwijnen de oude datums van dat bestand. Wis je een bestand terwijl Claude het leest, dan wordt het niet meer ingelezen.
+- Het blad van de leerlijn is nu alleen te lezen: wat je daarin typte, werd nooit bewaard. Exporteer ze naar Word als je ze wilt aanpassen.
+- De zoekfunctie opent meteen het juiste tabblad.
+
 ## 0.2.25 (14 december 2026)
 
 **Je ziet eerst wat naar Claude gaat**
